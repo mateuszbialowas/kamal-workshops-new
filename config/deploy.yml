@@ -1,10 +1,5 @@
-# Name of your application. Used to uniquely configure containers.
 service: kamal_workshops_new
-
-# Name of the container image (use your-user/app-name on external registries).
 image: kamaldh3/kamal_workshops_new
-
-# Deploy to these servers.
 servers:
   web:
     - 207.154.193.151
